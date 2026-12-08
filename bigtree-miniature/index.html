@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>창원 빅트리, 미니어처로 보는 하루</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+html,body{margin:0;background:#000;overflow:hidden;font-family:'Noto Sans KR',sans-serif}
+#stage,#ov{position:absolute;left:0;top:0;width:100vw;height:100vh}
+canvas{display:block}
+.sign{position:absolute;left:50%;transform:translateX(-50%);background:#5b3a22;color:#fff;border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;text-align:center;white-space:pre;font-weight:700}
+.sign::before{content:'';position:absolute;inset:8px;border:3px solid rgba(255,255,255,.85);border-radius:12px}
+#sub{bottom:23%;font-size:54px;line-height:1.32;padding:26px 48px;min-width:520px}
+#title{top:17%;padding:30px 60px 34px;min-width:640px}
+#title b{display:block;font-weight:900;font-size:124px;letter-spacing:-3px;line-height:1.1}
+#title span{display:block;font-size:44px;margin-top:6px;color:#ffe9b8}
+#end{top:15%;padding:34px 56px;min-width:720px}
+#end b{display:block;font-weight:900;font-size:86px;line-height:1.22;letter-spacing:-2px}
+#end span{display:block;font-size:42px;margin-top:14px;color:#ffe27a}
+#hud{position:absolute;left:54px;top:150px;color:#fff;font:700 34px 'DejaVu Sans Mono',monospace;
+  background:rgba(0,0,0,.42);padding:10px 18px;border-radius:8px;letter-spacing:1px}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="stage"></div>
+<div id="ov">
+  <div id="hud"></div>
+  <div class="sign" id="title"><b>창원 빅트리</b><span>대상공원 · 높이 40m 전망대</span></div>
+  <div class="sign" id="sub"></div>
+  <div class="sign" id="end"><b>당신의 경상남도,
+창원 빅트리</b><span>#2026경남관광AI공모전</span></div>
+</div>
+<script type="module" src="main.js"></script></body></html>

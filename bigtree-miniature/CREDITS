@@ -1,0 +1,11 @@
+창원 빅트리, 미니어처로 보는 하루 — third-party material
+
+Picture: drawn entirely in code (three.js r170, MIT). No photographs, footage or generated images.
+post.js: the tilt-shift lens pass from the Lemo-Opuscar library's Tilt-Shift Miniature style (github.com/lemomo-ai/lemo-opuscar, code under MIT).
+Rendering and sound helpers: Lemo-Opuscar core tools (core/render, core/audio/sfx.py), MIT.
+Font: Noto Sans KR (Google), SIL Open Font License 1.1, files from the @fontsource/noto-sans-kr package, in fonts/.
+HUD font: DejaVu Sans Mono (system font, Bitstream Vera / DejaVu licence).
+Music and sound effects: synthesised in mix.py for this film. No samples, no recordings.
+
+The model of the Big Tree follows press descriptions (a thick 40 m drum with a round roof deck and about twenty small artificial trees).
+Its colours, diameter and the surrounding city are estimates, not survey data.
