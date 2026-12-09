@@ -122,7 +122,18 @@ add(world, sfx.thump(.5, 80), 13.4, .5, .1)                               # the 
 for t in 26.2 + rng.random(14) * 1.6: add(world, sfx.click(1.5 + rng.random(), .18), float(t), .35, float(rng.uniform(-.7, .7)))   # windows coming on
 for k in range(48): add(world, sfx.click(2.2, .1), 14 + k / 8, .25, .5)   # the clock ticking through the hours
 
-mix = music * .9 + world
+# ---- narration: five lines (vo/*.wav, Supertonic TTS), music and world ducked under them ----
+VO = [('n1', 0.7), ('n2', 7.2), ('n3', 14.5), ('n4', 22.4), ('n5', 26.7)]
+voice = np.zeros(N, np.float32); gate = np.zeros(N, np.float32)
+for name, t0 in VO:
+    x, sr = sf.read(os.path.join(HERE, 'vo', name + '_s0.wav'), dtype='float32')
+    n = int(len(x) * SR / sr); x = np.interp(np.arange(n) * sr / SR, np.arange(len(x)), x).astype(np.float32)
+    x = hp(x, 90); x = x / (np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) + 1e-9) * .16      # same loudness per line
+    x = np.tanh(x * 1.6) / 1.6                                                           # soft-knee the peaks
+    i = int(t0 * SR); voice[i:i + n] += x[: N - i]; gate[max(0, i - int(.15 * SR)): i + n + int(.25 * SR)] = 1
+k = int(.25 * SR); gate = np.convolve(gate, np.hanning(k) / np.hanning(k).sum(), 'same')
+duck = (1 - .6 * gate)[:, None]                                                          # about -8 dB under the voice
+mix = (music * .9 + world) * duck + voice[:, None] * 1.5
 for ch in range(2): mix[:, ch] = sfx.limit(mix[:, ch], .8)
 mix[-int(.4 * SR):] *= np.linspace(1, 0, int(.4 * SR))[:, None]
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)

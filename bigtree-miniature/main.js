@@ -129,7 +129,7 @@ function shotAt(t, h) {
 // ---------- overlay ----------
 const $ = (id) => document.getElementById(id);
 const fade = (t, a, b, f = 0.35) => Math.min(ss(seg(t, a, a + f)), 1 - ss(seg(t, b - f, b)));
-const SUBS = [[7.0, 12.6, '공원 숲길을 따라\n언덕 위로'], [14.5, 19.6, '옥상에는 인공나무가 선\n원형 전망대'], [22.5, 25.7, '창원 시가지 위로\n해가 진다']];
+const SUBS = [[7.0, 12.4, '주차장에서 숲길 따라\n걸어서 10분'], [14.4, 19.6, '옥상 나무 정원에 서면\n창원 시가지가 한눈에'], [22.4, 25.8, '해 질 무렵, 도시 위로\n노을이 내려앉는다']];
 window.CUES = [{ t0: 1.0, t1: 5.6, text: '창원 빅트리 · 대상공원 높이 40m 전망대' }, ...SUBS.map(([t0, t1, text]) => ({ t0, t1, text: text.replace('\n', ' ') })), { t0: 26.4, t1: 30, text: '당신의 경상남도, 창원 빅트리 #2026경남관광AI공모전' }];
 function overlay(t, s) {
   const c = clockAt(t), hh = Math.floor(c / 3600), mm = Math.floor(c % 3600 / 60);

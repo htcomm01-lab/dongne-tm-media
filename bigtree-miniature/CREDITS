@@ -9,3 +9,8 @@ Music and sound effects: synthesised in mix.py for this film. No samples, no rec
 
 The model of the Big Tree follows press descriptions (a thick 40 m drum with a round roof deck and about twenty small artificial trees).
 Its colours, diameter and the surrounding city are estimates, not survey data.
+
+Narration
+- Voice: synthetic speech, Supertonic 2 TTS (Supertone Inc.; model under the OpenRAIL-M licence,
+  code MIT), run offline through sherpa-onnx (Apache-2.0), voice style 0, speed 1.05.
+  The five lines are in vo/ and their text in cues.json. No human voice was recorded.

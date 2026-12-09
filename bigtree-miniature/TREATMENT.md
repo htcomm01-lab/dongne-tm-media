@@ -53,3 +53,16 @@ Silences: a half-beat rest before the cut at 6.0, and bars 12–13.
 ## 8. Subtitle and title design
 
 Park signboard panels (brown board, white rule, white Noto Sans KR), in the lower blur band above the Reels interface zone. A time-lapse clock with speed readout at top left.
+
+## Narration (added)
+
+| t (s) | line | shot |
+|---|---|---|
+| 0.7 | 창원 대상공원 언덕 위, 높이 40미터 전망대, 빅트리. | A |
+| 7.2 | 주차장에서 숲길을 따라, 걸어서 10분. | B |
+| 14.5 | 옥상 나무 정원에 서면, 창원 시가지가 한눈에 펼쳐집니다. | C |
+| 22.4 | 해 질 무렵엔, 도시 위로 노을이 내려앉습니다. | D (over the silence) |
+| 26.7 | 당신의 경상남도, 창원 빅트리. | E |
+
+Music and foley drop about 8 dB under each line. Admission price and opening hours are left out of the
+picture and the voice on purpose: they could not be confirmed for December 2026 and belong in the post text.
